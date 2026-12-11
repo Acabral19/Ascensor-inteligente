@@ -1,0 +1,4 @@
+version: "1.0.0"
+description: "Motores paso a paso STEP/DIR con RMT: rampas de aceleracion, posicion y varios motores"
+dependencies:
+  idf: ">=5.0"

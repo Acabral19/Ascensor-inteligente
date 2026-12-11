@@ -1,0 +1,5 @@
+# --- Ascensor: ESP32 clasico, ESP-IDF 6.1 ---
+# Silencia el aviso del driver I2C clasico (lo usa el componente lcd_i2c)
+CONFIG_I2C_SUPPRESS_DEPRECATE_WARN=y
+# Flash de 2 MB (el firmware ocupa ~170 KB, sobra espacio; funciona tambien en placas de 4 MB)
+CONFIG_ESPTOOLPY_FLASHSIZE_2MB=y
